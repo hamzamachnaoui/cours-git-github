@@ -1,6 +1,8 @@
 # Git Problèmes #8 : Your local changes would be overwritten
 
-📺 Vidéo : *bientôt sur la chaîne [Hamza Ma](https://www.youtube.com/channel/UCuz8NyuPlJwrh3tHP7tu3tg)*
+[![Regarder la vidéo](https://img.youtube.com/vi/OE3f9y_PO4c/maxresdefault.jpg)](https://www.youtube.com/watch?v=OE3f9y_PO4c)
+
+📺 **Vidéo :** [Git « Your local changes would be overwritten » : 3 solutions](https://www.youtube.com/watch?v=OE3f9y_PO4c)
 
 ## L'erreur
 
