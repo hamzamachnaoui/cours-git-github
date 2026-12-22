@@ -1,6 +1,8 @@
 # Git Problèmes #6 : Commit sur la mauvaise branche
 
-📺 Vidéo : *bientôt sur la chaîne [Hamza Ma](https://www.youtube.com/channel/UCuz8NyuPlJwrh3tHP7tu3tg)*
+[![Regarder la vidéo](https://img.youtube.com/vi/BSmsmyP-zCc/maxresdefault.jpg)](https://www.youtube.com/watch?v=BSmsmyP-zCc)
+
+📺 **Vidéo :** [Commit sur la mauvaise branche Git ? Le déplacer en 3 commandes](https://www.youtube.com/watch?v=BSmsmyP-zCc)
 
 ## Comprendre
 
