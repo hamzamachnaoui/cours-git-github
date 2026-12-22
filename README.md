@@ -183,7 +183,15 @@ Le dossier [`projet-exemple`](./projet-exemple) contient un petit site pour t'en
 | # | Problème | Ressources |
 |---|---|---|
 | 1 | `git push` rejected (fetch first) | [01-push-rejected](./01-push-rejected) · [▶ vidéo](https://www.youtube.com/watch?v=8Lk0sc89Jp0) |
-| 2 | Permission denied (publickey) | bientôt |
+| 2 | Permission denied (publickey) | [02-permission-denied-publickey](./02-permission-denied-publickey) · [▶ vidéo](https://www.youtube.com/watch?v=4vg93fxtAyw) |
+| 3 | Support for password authentication was removed | [03-password-authentication-removed](./03-password-authentication-removed) · [▶ vidéo](https://www.youtube.com/watch?v=q1ohsj3KXkE) |
+| 4 | CONFLICT (content): Merge conflict | [04-merge-conflict](./04-merge-conflict) · [▶ vidéo](https://www.youtube.com/watch?v=54I1Btfe6kA) |
+| 5 | Annuler son dernier commit | [05-annuler-un-commit](./05-annuler-un-commit) · [▶ vidéo](https://www.youtube.com/watch?v=6IENGSo5aiA) |
+| 6 | Commit sur la mauvaise branche | [06-commit-mauvaise-branche](./06-commit-mauvaise-branche) · vidéo bientôt |
+| 7 | Un fichier secret (.env) poussé sur GitHub | [07-fichier-secret-env](./07-fichier-secret-env) · vidéo bientôt |
+| 8 | Your local changes would be overwritten | [08-local-changes-overwritten](./08-local-changes-overwritten) · vidéo bientôt |
+| 9 | You are in 'detached HEAD' state | [09-detached-head](./09-detached-head) · vidéo bientôt |
+| 10 | Récupérer un commit perdu : git reflog | [10-git-reflog](./10-git-reflog) · vidéo bientôt |
 
 ---
 
