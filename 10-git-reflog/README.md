@@ -1,6 +1,8 @@
 # Git Problèmes #10 : Récupérer un commit perdu : git reflog
 
-📺 Vidéo : *bientôt sur la chaîne [Hamza Ma](https://www.youtube.com/channel/UCuz8NyuPlJwrh3tHP7tu3tg)*
+[![Regarder la vidéo](https://img.youtube.com/vi/_6CJMFGfJFw/maxresdefault.jpg)](https://www.youtube.com/watch?v=_6CJMFGfJFw)
+
+📺 **Vidéo :** [Récupérer un commit perdu avec git reflog (après un reset --hard)](https://www.youtube.com/watch?v=_6CJMFGfJFw)
 
 ## Comprendre
 
