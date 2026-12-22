@@ -1,6 +1,8 @@
 # Git Problèmes #9 : You are in 'detached HEAD' state
 
-📺 Vidéo : *bientôt sur la chaîne [Hamza Ma](https://www.youtube.com/channel/UCuz8NyuPlJwrh3tHP7tu3tg)*
+[![Regarder la vidéo](https://img.youtube.com/vi/u4QrlfV4vwA/maxresdefault.jpg)](https://www.youtube.com/watch?v=u4QrlfV4vwA)
+
+📺 **Vidéo :** [Git « detached HEAD » : c'est grave ? Comprendre et en sortir](https://www.youtube.com/watch?v=u4QrlfV4vwA)
 
 ## L'erreur
 
