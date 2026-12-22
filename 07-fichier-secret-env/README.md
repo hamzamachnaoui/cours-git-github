@@ -1,6 +1,8 @@
 # Git Problèmes #7 : Un fichier secret (.env) poussé sur GitHub
 
-📺 Vidéo : *bientôt sur la chaîne [Hamza Ma](https://www.youtube.com/channel/UCuz8NyuPlJwrh3tHP7tu3tg)*
+[![Regarder la vidéo](https://img.youtube.com/vi/0pyNQz1tle0/maxresdefault.jpg)](https://www.youtube.com/watch?v=0pyNQz1tle0)
+
+📺 **Vidéo :** [Fichier .env poussé sur GitHub ? Les bons réflexes (sécurité)](https://www.youtube.com/watch?v=0pyNQz1tle0)
 
 ## Comprendre
 
@@ -28,7 +30,8 @@ Le fichier est encore dans les anciens commits. Pour l'effacer complètement :
 ```bash
 pip install git-filter-repo
 git filter-repo --path .env --invert-paths
-git push --force               # cas exceptionnel : préviens ton équipe (re-clone)
+git remote add origin https://github.com/TON-PSEUDO/TON-DEPOT.git   # filter-repo retire le lien origin
+git push --force -u origin main   # cas exceptionnel : préviens ton équipe (re-clone)
 ```
 
 ---
